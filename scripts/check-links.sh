@@ -3,7 +3,7 @@
 # 403/429 are treated as "reachable but bot-blocked" (reported, not failed). 404/410/000 fail.
 set -u
 cd "$(dirname "$0")/.."
-{ node scripts/validate.mjs --urls; grep -oE 'https://[^"< ]+' index.html README.md | cut -d: -f2- ; } | sort -u > /tmp/pf-urls.txt
+{ node scripts/validate.mjs --urls; grep -ohE 'https://[^"<> )]+' index.html README.md | sed -E 's/[),.*]+$//' ; } | sort -u > /tmp/pf-urls.txt
 fail=0
 check() {
   u="$1"; code=000
