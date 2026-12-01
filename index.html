@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pathforge: zero to job-ready in AI, offensive and quantum-safe security</title>
+<meta name="description" content="Pathforge is a free, ethics-first 10-stage cybersecurity career roadmap with verified free labs, honest cert costs, proof-of-skill projects, a skills radar and a 30/60/90-day plan.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ethics" role="note">
+  <strong>Ethics &amp; authorization:</strong> practice only on your own lab, on devices you own, and on sanctioned platforms (CTFs, HTB, TryHackMe, PortSwigger, pwn.college, Gandalf, Crucible). Never test third-party systems without written authorization. This site is defensive and educational.
+</div>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Free • Open source • No account • Your data stays in your browser</p>
+    <h1><span class="logo">⟡</span> Pathforge</h1>
+    <p class="lede">A 10-stage, zero-to-job-ready roadmap for <b>AI security</b>, <b>offensive security</b> and <b>quantum-safe cryptography</b>. Free hands-on labs, honest certification costs, and a proof-of-skill project at every stage.</p>
+    <div class="cta">
+      <button id="loadPreset" class="btn primary">Load Forrest Jones preset</button>
+      <button id="resetAll" class="btn">Start blank</button>
+      <a class="btn ghost" href="#plan">30/60/90 plan</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel" id="dashboard" aria-labelledby="dashH">
+    <h2 id="dashH">Your skills radar</h2>
+    <div class="dash">
+      <div class="radarbox">
+        <svg id="radar" viewBox="-170 -170 340 340" role="img" aria-label="Skills radar chart across the 10 stages"></svg>
+        <p class="legend"><span class="sw cur"></span> You now <span class="sw tgt"></span> Job-ready target (80%)</p>
+      </div>
+      <div class="side">
+        <div class="meter"><div id="overallBar"></div></div>
+        <p><b id="overallPct">0%</b> overall readiness <span class="muted">(half self-rating, half checklist completion)</span></p>
+        <div id="presetCard" class="presetcard" hidden></div>
+        <div class="io">
+          <button id="exportBtn" class="btn">Export progress (JSON)</button>
+          <label class="btn file">Import JSON <input id="importFile" type="file" accept="application/json" hidden></label>
+          <span id="ioMsg" class="muted" role="status"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="roadmap" aria-labelledby="roadH">
+    <h2 id="roadH">The 10-stage roadmap</h2>
+    <nav id="stageNav" class="stagenav" aria-label="Stages"></nav>
+    <div id="stages"></div>
+  </section>
+
+  <section class="panel" id="plan" aria-labelledby="planH">
+    <h2 id="planH">Skills gaps and the 30/60/90-day plan</h2>
+    <div id="gaps" class="gaps"></div>
+    <div id="phases" class="phases"></div>
+  </section>
+
+  <section class="panel" id="credits" aria-labelledby="credH">
+    <h2 id="credH">Credits &amp; inspiration</h2>
+    <ul id="creditList"></ul>
+    <p class="muted">claude-red is an MIT-licensed project by SnailSploit. Pathforge links to it as a study resource only and reproduces none of its content. Use any offensive material only in authorized labs and CTFs.</p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Built by Forrest Jones. Costs are approximate list prices: confirm on each vendor page. Links verified by CI. Nothing here is legal advice; follow the law and every platform's rules.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

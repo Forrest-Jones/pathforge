@@ -1,0 +1,14 @@
+{
+  "name": "pathforge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pathforge: ethics-first, zero-to-job-ready cybersecurity career roadmap (AI security, offensive security, post-quantum).",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs && node scripts/dom-test.mjs",
+    "links": "bash scripts/check-links.sh"
+  },
+  "devDependencies": { "jsdom": "^26.0.0" },
+  "license": "MIT"
+}
